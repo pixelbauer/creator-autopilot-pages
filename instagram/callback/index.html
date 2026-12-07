@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Connecting…</title></head><body style="font:16px system-ui;padding:40px">
+<p>Connecting to Creator Autopilot…</p>
+<script>
+  // Instagram requires an https redirect URI. This page hands the login code to the locally running app.
+  location.replace('http://localhost:3000/auth/instagram/callback' + location.search);
+</script>
+</body></html>
